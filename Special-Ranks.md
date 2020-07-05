@@ -101,4 +101,4 @@ In case you want to merge your ranks to one above them, and you dont vant to rev
 Player first has to satisfy conditions for linked ranks as well as conditions of rank where it is defined in order to obtain 
 it.
 
-Last thing, to reload modified ranks use `/wconfig ranks`. 
+Last thing, to reload modified ranks use `wconfig ranks`. 
