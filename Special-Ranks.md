@@ -3,8 +3,8 @@
 This plugin comes with nice rank system. There are a build in ranks that are more important for administration, special 
 ranks modifies gameplay and adds some cosmetics. You can define your own special ranks wia json file. Plugin will 
 generate a folder for all json files required for all configurations. Plugin also generates default file for 
-every possible config. You can find config file for special ranks in **mindustry-server\config\mods\The_Worst\config**. 
-It should be called **specialRanks.json**. The file should look like something like this:
+every possible config. You can find config file for special ranks in `mindustry-server\config\mods\The_Worst\config\`. 
+It should be called `specialRanks.json`. The file should look like something like this:
 ```json
 {
     "ranks":[
@@ -59,8 +59,7 @@ gameplay.
 ```json
 "permissions":["suicide","colorCombo"],
 ```
-You can assign how many permissions you want. List of permissions and what they do can be obtained via command `/worsthelp 
-permissions`.Another important one is *"description"*. 
+You can assign how many permissions you want. List of permissions and what they do is here.Another important one is *"description"*. 
 ```json
 "description":{
     "default":"put your description here.",
