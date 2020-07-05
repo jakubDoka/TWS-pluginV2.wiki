@@ -59,7 +59,7 @@ gameplay.
 ```json
 "permissions":["suicide","colorCombo"],
 ```
-You can assign how many permissions you want. List of permissions and what they do is [here](https://github.com/jakubDoka/TWS-pluginV2/wiki/Property-List).Another important one is *"description"*. 
+You can assign how many permissions you want. List of permissions and what they do is [here](https://github.com/jakubDoka/TWS-pluginV2/wiki/Property-List#permissions).Another important one is *"description"*. 
 ```json
 "description":{
     "default":"put your description here.",
