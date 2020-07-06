@@ -1,6 +1,6 @@
 # Property List
 
-## Weapon types
+## Bullet types
 
 ```
 artilleryDense artilleryPlastic artilleryPlasticFrag artilleryHoming artilleryIncendiary artilleryExplosive artilleryUnit 
