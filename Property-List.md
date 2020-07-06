@@ -66,3 +66,26 @@ loadoutVotes
 ```
 
 These are used in `mindustry-server\config\mods\The_Worst\config\specialRanks.json` in *"quests"* property.
+
+# Items
+
+```
+copper
+lead
+metaglass
+graphite
+sand
+coal
+titanium
+thorium
+scrap
+silicon
+plastanium
+phase-fabric
+surge-alloy
+spore-pod
+blast-compound
+pyratite
+```
+
+These are used in `mindustry-server\config\mods\The_Worst\config\weapons.json` as *"item"* property.
