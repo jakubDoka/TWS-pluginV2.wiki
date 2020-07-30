@@ -3,12 +3,30 @@
 ## Bullet types
 
 ```
-artilleryDense artilleryPlastic artilleryPlasticFrag artilleryHoming artilleryIncendiary artilleryExplosive artilleryUnit 
-flakScrap flakLead flakPlastic flakExplosive flakSurge flakGlass glassFrag missileExplosive missileIncendiary missileSurge 
-missileJavelin missileSwarm missileRevenant standardCopper standardDense standardThorium standardHoming standardIncendiary 
-standardMechSmall standardGlaive standardDenseBig standardThoriumBig standardIncendiaryBig lancerLaser meltdownLaser lightning 
-arc damageLightning waterShot cryoShot slagShot oilShot fireball basicFlame pyraFlame driverBolt healBullet healBulletBig 
-frag eruptorShot bombExplosive bombIncendiary bombOil
+    //artillery
+    artilleryDense, artilleryPlastic, artilleryPlasticFrag, artilleryHoming, artilleryIncendiary, artilleryExplosive, artilleryUnit,
+
+    //flak
+    flakScrap, flakLead, flakPlastic, flakExplosive, flakSurge, flakGlass, glassFrag,
+
+    //missiles
+    missileExplosive, missileIncendiary, missileSurge, missileJavelin, missileSwarm, missileRevenant,
+
+    //standard
+    standardCopper, standardDense, standardThorium, standardHoming, standardIncendiary, standardMechSmall,
+    standardGlaive, standardDenseBig, standardThoriumBig, standardIncendiaryBig,
+
+    //electric
+    lancerLaser, meltdownLaser, lightning, arc, damageLightning,
+
+    //liquid
+    waterShot, cryoShot, slagShot, oilShot,
+
+    //environment, misc.
+    fireball, basicFlame, pyraFlame, driverBolt, healBullet, healBulletBig, frag, eruptorShot,
+
+    //bombs
+    bombExplosive, bombIncendiary, bombOil;
 ```
 
 These are used in `mindustry-server\config\mods\The_Worst\config\weapons.json` as *"bullet"* property.
